@@ -1,1 +1,1 @@
-Welcome to the ARDFManager wiki!
+# ARDF Manager
