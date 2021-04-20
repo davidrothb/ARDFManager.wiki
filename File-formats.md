@@ -16,9 +16,9 @@ Either the category or gender and year of birth have to be filled ( the category
 
 [SINumber*; Name*; Surname*; Category*; Gender; Year of birth; Callsign; Country/club; _blank column_; Start number; Index] 
 
-Example row (Everything filled): 6051614; Anna; Karenina; D19; 2002 ; OK1ABC ; FOX ; ; 20; FOX0201
-Example row (Specified category): 123532; Jan; Novak; M20; ; ; CZE;; 40; ASP9645
-Example row (Specified gender and YOB): 123532; Dan; Vzorový; ; 0 ; 1996 ;OK2AXD; GBM;; 3; GBM9605
+* Example row (Everything filled): 6051614; Anna; Karenina; D19; 2002 ; OK1ABC ; FOX ; ; 20; FOX0201
+* Example row (Specified category): 123532; Jan; Novak; M20; ; ; CZE;; 40; ASP9645
+* Example row (Specified gender and YOB): 123532; Dan; Vzorový; ; 0 ; 1996 ;OK2AXD; GBM;; 3; GBM9605
 
 ## Export
 With competitors and categories, the export is either in CSV or in the .txt file. The format is the same as the import format. 
