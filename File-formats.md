@@ -12,7 +12,7 @@ For import, ARDFManager uses CSV files with a semicolon as a separator.  The val
 ### Categories import format
 
 ### Competitors import format
-Either the category or gender and year of birth have to be filled ( the category would be decided automatically). In case of conflict, the app will ask for specification
+Either the category or gender and year of birth have to be filled ( the category would be decided automatically). In case of conflict, the app will ask for specifications. **There is an empty column between Country/Club and Start number - this is to ensure compatibility for another ARDF software.**
 
 [SINumber*; Name*; Surname*; Category*; Gender; Year of birth; Callsign; Country/club; _blank column_; Start number; Index] 
 
